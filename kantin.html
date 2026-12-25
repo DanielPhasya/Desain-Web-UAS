@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Kantin - JasTiFud Kampus A UNJ</title>
+    <!-- Menghubungkan font Inter sesuai tipografi Figma -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- File CSS akan kita isi setelah semua HTML selesai -->
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <!-- Kerangka Header: Seragam dengan index.html -->
+    <header>
+        <a href="index.html">
+            <img src="img/logo jastifud.png" alt="Logo JasTiFud Kampus A UNJ" width="120">
+            <strong>JasTiFud Kampus A UNJ</strong>
+        </a>
+
+        <nav aria-label="Navigasi Utama">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="kantin.html">Kantin</a></li>
+                <li><a href="pesan.html">Pesan</a></li>
+                <li><a href="pembayaran.html">Pembayaran</a></li>
+                <li><a href="riwayat.html">Riwayat &amp; Status</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Kerangka Main: Daftar kantin, menu, dan tabel jadwal -->
+    <main>
+
+        <!-- Bagian Pengantar Halaman Kantin -->
+        <section id="promo-kantin">
+            <h1>Daftar Kantin dan Menu Favorit</h1>
+            <p>Pilih langsung dari 3 kantin utama di Kampus A UNJ dan titipkan pesananmu ke Runner kami.</p>
+            <p>
+                <a href="#kantin-blok-m">Kantin Blok M</a> |
+                <a href="#kantin-biru">Kantin Biru</a> |
+                <a href="#kantin-daksinapati">Kantin Daksinapati</a> |
+                <a href="#jadwal-kantin">Jadwal &amp; Tarif</a>
+            </p>
+        </section>
+
+        <!-- Bagian Kategori Menu -->
+        <section id="kategori-menu">
+            <h2>Kategori Menu</h2>
+            <ul>
+                <li>Makanan Berat</li>
+                <li>Aneka Mie</li>
+                <li>Minuman Segar</li>
+                <li>Cemilan</li>
+                <li>Kebab dan Roti</li>
+            </ul>
+        </section>
+
+        <!-- Bagian Daftar 3 Kantin Utama -->
+        <section id="kantin-favorit">
+            <h2>Kantin Favorit Kampus A UNJ</h2>
+
+            <!-- Kantin 1: Kantin Blok M -->
+            <article id="kantin-blok-m">
+                <h3>Kantin Blok M</h3>
+                <p>Status: <strong>Buka Sekarang</strong> | Kondisi: Kantin Normal | Rating: 4.8/5 | Estimasi: 15 Menit</p>
+                <p>Kategori: Nasi, Ayam, Kopi, Masakan Indonesia</p>
+
+                <figure>
+                    <img src="img/ayam geprek.avif" alt="Nasi Ayam Geprek Mas Ba'oy" width="300">
+                    <figcaption>Nasi Ayam Geprek Mas Ba'oy, Lt. 3 - Rp 20.000</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="img/Kopi susu.jpeg" alt="Kopi Susu Dingin Kantin Blok M" width="300">
+                    <figcaption>Kopi Susu Dingin, Lt. 2 - Rp 15.000</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="img/es teh manis.jpg" alt="Es Teh Manis Kantin Blok M" width="300">
+                    <figcaption>Es Teh Manis - Rp 5.000</figcaption>
+                </figure>
+
+                <h4>Ringkasan Menu Kantin Blok M</h4>
+                <ul>
+                    <li>Nasi Ayam Geprek Mas Ba'oy (Lt. 3) - Rp 20.000 <em>(Pilihan Level Pedas 1, 2, atau 3)</em></li>
+                    <li>Kopi Susu Dingin (Lt. 2) - Rp 15.000</li>
+                    <li>Es Teh Manis - Rp 5.000</li>
+                </ul>
+                <p><a href="pesan.html">Pesan dari Kantin Blok M</a></p>
+            </article>
+
+            <!-- Kantin 2: Kantin Biru -->
+            <article id="kantin-biru">
+                <h3>Kantin Biru</h3>
+                <p>Status: <strong>Buka Sekarang</strong> | Kondisi: Kantin Normal | Rating: 4.5/5 | Estimasi: 10 Menit</p>
+                <p>Kategori: Aneka Mie, Sup, Masakan Asia, Minuman</p>
+
+                <figure>
+                    <img src="img/mie ayam.webp" alt="Mie Ayam Kantin Biru" width="300">
+                    <figcaption>Mie Ayam - Rp 15.000</figcaption>
+                </figure>
+
+                <h4>Ringkasan Menu Kantin Biru</h4>
+                <ul>
+                    <li>Mie Ayam - Rp 15.000 <em>(Bisa tambah catatan sambal atau tanpa daun bawang)</em></li>
+                    <li>Kwetiau Goreng - Rp 15.000</li>
+                    <li>Es Jeruk - Rp 5.000</li>
+                </ul>
+                <p><a href="pesan.html">Pesan dari Kantin Biru</a></p>
+            </article>
+
+            <!-- Kantin 3: Kantin Daksinapati -->
+            <article id="kantin-daksinapati">
+                <h3>Kantin Daksinapati</h3>
+                <p>Status: <strong>Buka Sekarang</strong> | Kondisi: Agak Ramai | Rating: 4.9/5 | Estimasi: 15 Menit</p>
+                <p>Kategori: Makanan Berat, Camilan, Minuman Segar</p>
+
+                <figure>
+                    <img src="img/nasi goreng.jpg" alt="Nasi Goreng Kantin Daksinapati" width="300">
+                    <figcaption>Nasi Goreng - Rp 15.000</figcaption>
+                </figure>
+
+                <h4>Ringkasan Menu Kantin Daksinapati</h4>
+                <ul>
+                    <li>Nasi Goreng - Rp 15.000 <em>(Pilihan Level Pedas 1, 2, atau 3)</em></li>
+                    <li>Roti Bakar - Rp 12.000</li>
+                    <li>Es Teh Manis - Rp 5.000</li>
+                </ul>
+                <p><a href="pesan.html">Pesan dari Kantin Daksinapati</a></p>
+            </article>
+        </section>
+
+        <!-- Bagian Tabel Jadwal Kantin dan Tarif Layanan -->
+        <section id="jadwal-kantin">
+            <h2>Jadwal Kantin dan Tarif Layanan</h2>
+            <table>
+                <caption>Daftar Jam Buka, Estimasi Waktu, Ongkos Titip, dan Biaya Layanan Kampus A UNJ</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Kantin</th>
+                        <th scope="col">Jam Buka</th>
+                        <th scope="col">Estimasi Waktu</th>
+                        <th scope="col">Ongkos Titip</th>
+                        <th scope="col">Biaya Layanan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                         <td>Kantin Blok M</td>
+                        <td>07.00 - 18.00 WIB</td>
+                        <td>15 Menit</td>
+                        <td>Rp 3.000</td>
+                        <td>Rp 1.000</td>
+                    </tr>
+                    <tr>
+                        <td>Kantin Biru</td>
+                        <td>07.00 - 18.00 WIB</td>
+                        <td>10 Menit</td>
+                        <td>Rp 3.000</td>
+                        <td>Rp 1.000</td>
+                    </tr>
+                    <tr>
+                        <td>Kantin Daksinapati</td>
+                        <td>07.00 - 18.00 WIB</td>
+                        <td>15 Menit</td>
+                        <td>Rp 3.000</td>
+                        <td>Rp 1.000</td>
+                     </tr>
+</tbody>
+            </table>
+        </section>
+
+        <!-- Bagian Samping: Info Biaya dan Catatan Menu -->
+        <aside>
+            <h2>Info Tarif &amp; Catatan Pesanan</h2>
+            <p>Setiap pesanan dikenakan ongkos titip tetap <strong>Rp 3.000</strong> dan biaya layanan <strong>Rp 1.000</strong> untuk pengantaran ke seluruh gedung di Kampus A UNJ.</p>
+            <p>Ingin mengatur level pedas atau request khusus (misalnya tanpa timun atau es sedikit)? Kamu bisa mengisinya pada formulir di halaman <a href="pesan.html">Pesan</a>.</p>
+        </aside>
+
+    </main>
+
+    <!-- Kerangka Footer: Seragam dengan index.html -->
+    <footer>
+        <h2>Kontak dan Informasi</h2>
+        <p>Area layanan: Kampus A Universitas Negeri Jakarta (<a href="https://maps.app.goo.gl/rJh5ktwyUwh27aVx5" target="_blank" rel="noopener noreferrer">Lihat di Google Maps</a>)</p>
+        <p>Email: info@jastifud.ac.id</p>
+        <p>Telepon: (021) 12345678</p>
+        <p>&copy; 2026 JasTiFud Kampus A UNJ. Hak cipta dilindungi.</p>
+    </footer>
+
+</body>
+</html>

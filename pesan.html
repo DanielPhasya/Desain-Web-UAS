@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan &amp; Checkout - JasTiFud Kampus A UNJ</title>
+    <!-- Menghubungkan font Inter sesuai tipografi Figma -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- File CSS akan kita isi setelah semua HTML selesai -->
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <!-- Kerangka Header: Seragam dengan index.html dan kantin.html -->
+    <header>
+        <a href="index.html">
+            <img src="img/logo jastifud.png" alt="Logo JasTiFud Kampus A UNJ" width="120">
+            <strong>JasTiFud Kampus A UNJ</strong>
+        </a>
+
+        <nav aria-label="Navigasi Utama">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="kantin.html">Kantin</a></li>
+                <li><a href="pesan.html">Pesan</a></li>
+                <li><a href="pembayaran.html">Pembayaran</a></li>
+                <li><a href="riwayat.html">Riwayat &amp; Status</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Kerangka Main: Formulir pemesanan dan ringkasan biaya -->
+    <main>
+
+        <!-- Bagian Judul Halaman -->
+        <section id="judul-pesan">
+            <h1>Checkout &amp; Lokasi Antar</h1>
+            <p>Lengkapi data pemesan, detail menu, dan titik pengantaran di area Kampus A UNJ sebelum melanjutkan ke pembayaran.</p>
+            <p>
+                <a href="#form-checkout">Isi Formulir Pesanan</a> |
+                <a href="#ringkasan-pesanan">Lihat Ringkasan Biaya</a>
+            </p>
+        </section>
+
+        <!-- Bagian Formulir Pemesanan (gabungan detail produk & checkout Figma) -->
+        <section id="form-checkout">
+            <h2>Formulir Pemesanan</h2>
+
+            <!-- Menggunakan method GET agar tombol submit langsung berpindah ke pembayaran.html tanpa JavaScript -->
+            <form action="pembayaran.html" method="get">
+
+                <!-- Kelompok 1: Data Pemesan -->
+                <fieldset>
+                    <legend>Data Pemesan</legend>
+
+                    <p>
+                        <label for="nama">Nama Lengkap:</label><br>
+                        <input type="text" id="nama" name="nama" placeholder="Contoh: Chairul Tanjung" required>
+                    </p>
+
+                    <p>
+                        <label for="email-unj">Email UNJ:</label><br>
+                        <input type="email" id="email-unj" name="email_unj" placeholder="nama@mahasiswa.unj.ac.id" required>
+                    </p>
+
+                    <p>
+                        <label for="telepon">Nomor HP / WhatsApp:</label><br>
+                        <input type="tel" id="telepon" name="telepon" placeholder="Contoh: 081234567890" required>
+                    </p>
+
+                    <p>Status Pemesan:</p>
+                    <p>
+                        <input type="radio" id="status-mahasiswa" name="status_buyer" value="mahasiswa" checked required>
+                        <label for="status-mahasiswa">Mahasiswa</label><br>
+
+                        <input type="radio" id="status-dosen" name="status_buyer" value="dosen_karyawan" required>
+                        <label for="status-dosen">Dosen / Karyawan</label>
+                    </p>
+                </fieldset>
+
+                <!-- Kelompok 2: Titik Penjemputan & Detail Menu -->
+                <fieldset>
+                    <legend>Titik Penjemputan &amp; Detail Menu</legend>
+
+                    <p>
+                        <label for="pilih-kantin">Pilih Kantin:</label><br>
+                        <select id="pilih-kantin" name="kantin" required>
+                            <option value="blok-m">Kantin Blok M</option>
+                            <option value="biru">Kantin Biru</option>
+                            <option value="daksinapati">Kantin Daksinapati</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="pilih-menu">Menu Utama:</label><br>
+                        <select id="pilih-menu" name="menu" required>
+                            <optgroup label="Kantin Blok M">
+                                <option value="ayam-geprek">Nasi Ayam Geprek Mas Ba'oy (Lt. 3) - Rp 20.000</option>
+                                <option value="kopi-susu">Kopi Susu Dingin (Lt. 2) - Rp 15.000</option>
+                                <option value="es-teh-blok-m">Es Teh Manis - Rp 5.000</option>
+                            </optgroup>
+                            <optgroup label="Kantin Biru">
+                                <option value="mie-ayam">Mie Ayam - Rp 15.000</option>
+                                <option value="kwetiau-goreng">Kwetiau Goreng - Rp 15.000</option>
+                                <option value="es-jeruk">Es Jeruk - Rp 5.000</option>
+                            </optgroup>
+                            <optgroup label="Kantin Daksinapati">
+                                <option value="nasi-goreng">Nasi Goreng - Rp 15.000</option>
+                                <option value="roti-bakar">Roti Bakar - Rp 12.000</option>
+                                <option value="es-teh-daksinapati">Es Teh Manis - Rp 5.000</option>
+                            </optgroup>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="jumlah">Jumlah Pesanan:</label><br>
+                        <input type="number" id="jumlah" name="jumlah" min="1" max="20" value="2" required>
+                    </p>
+
+                    <p>
+                        <label for="catatan-penjual">Menu Tambahan / Catatan untuk Penjual (opsional):</label><br>
+                        <textarea id="catatan-penjual" name="catatan_penjual" rows="3" placeholder="Contoh: dada ayam, jangan pakai timun, tambah Es Teh Manis 1"></textarea>
+                    </p>
+                </fieldset>
+
+                <!-- Kelompok 3: Titik Pengantaran di Kampus A UNJ -->
+                <fieldset>
+                    <legend>Titik Pengantaran (Kampus A UNJ)</legend>
+
+                    <p>
+                        <label for="gedung">Gedung / Lokasi Tujuan:</label><br>
+                        <select id="gedung" name="gedung" required>
+                            <option value="grk">Gedung Raden Kartini (GRK)</option>
+                            <option value="dewi-sartika">Gedung Dewi Sartika</option>
+                            <option value="ki-hajar">Gedung Ki Hajar Dewantara</option>
+                            <option value="bung-hatta">Gedung Bung Hatta</option>
+                            <option value="idb">Gedung IDB</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="detail-lokasi">Detail Lokasi (Lantai &amp; Ruang):</label><br>
+                        <input type="text" id="detail-lokasi" name="detail_lokasi" placeholder="Contoh: Lantai 3, Ruang 304" required>
+                    </p>
+
+                    <p>
+                        <label for="catatan-runner">Catatan untuk Runner (opsional):</label><br>
+                        <textarea id="catatan-runner" name="catatan_runner" rows="3" placeholder="Contoh: Saya pakai baju hitam dekat tangga"></textarea>
+                    </p>
+                </fieldset>
+
+                <!-- Kelompok 4: Metode Pembayaran (tanpa JasPay) -->
+                <fieldset>
+                    <legend>Metode Pembayaran</legend>
+
+                    <p>
+                        <input type="radio" id="bayar-qris" name="metode" value="qris" checked required>
+                        <label for="bayar-qris">QRIS (scan kode QR milik Runner)</label><br>
+
+                        <input type="radio" id="bayar-cod" name="metode" value="cod" required>
+                        <label for="bayar-cod">Tunai saat diantar (COD)</label>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Lanjut ke Pembayaran</button>
+                    <button type="reset">Ulangi Formulir</button>
+                </p>
+            </form>
+        </section>
+
+        <!-- Bagian Tabel Ringkasan Biaya (contoh simulasi pesanan aktif #JST-8902) -->
+        <section id="ringkasan-pesanan">
+            <h2>Contoh Ringkasan Pesanan (#JST-8902)</h2>
+            <p>Titik jemput: <strong>Kantin Blok M</strong> | Titik antar: <strong>Gedung Raden Kartini (GRK), Lantai 3, Ruang 304</strong></p>
+
+            <table>
+                <caption>Rincian Biaya Contoh Pesanan Aktif</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Keterangan</th>
+                        <th scope="col">Jumlah</th>
+                        <th scope="col">Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Nasi Ayam Geprek Mas Ba'oy (Rp 20.000)</td>
+                        <td>2 porsi</td>
+                        <td>Rp 40.000</td>
+                    </tr>
+                    <tr>
+                        <td>Ongkos titip (pengantaran Runner)</td>
+                        <td>1 pesanan</td>
+                        <td>Rp 3.000</td>
+                    </tr>
+                    <tr>
+                        <td>Biaya layanan</td>
+                        <td>1 pesanan</td>
+                        <td>Rp 1.000</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="2">Total Pembayaran</th>
+                        <td><strong>Rp 44.000</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+    </main>
+
+    <!-- Kerangka Footer: Seragam dengan halaman lainnya -->
+    <footer>
+        <h2>Kontak dan Informasi</h2>
+        <p>Area layanan: Kampus A Universitas Negeri Jakarta (<a href="https://maps.app.goo.gl/rJh5ktwyUwh27aVx5" target="_blank" rel="noopener noreferrer">Lihat di Google Maps</a>)</p>
+        <p>Email: info@jastifud.ac.id</p>
+        <p>Telepon: (021) 12345678</p>
+        <p>&copy; 2026 JasTiFud Kampus A UNJ. Hak cipta dilindungi.</p>
+    </footer>
+
+</body>
+</html>

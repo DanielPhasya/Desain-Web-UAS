@@ -1,0 +1,865 @@
+/* =========================================================
+   STYLESHEET UTAMA - JASTIFUD KAMPUS A UNJ
+   HTML & CSS Murni (Tanpa Framework)
+   ========================================================= */
+
+/* 1. VARIABEL WARNA & TIPOGRAFI (Sesuai Token Figma) */
+:root {
+    --latar-putih: #FFFFFF;
+    --warna-utama: #17613F;
+    --teks-utama: #302A26;
+    --teks-sekunder: #80746C;
+
+    /* Warna turunan tipis untuk hover, badge, garis, dan latar lembut */
+    --hijau-hover: #114B30;
+    --hijau-lembut: #EAF4EE;
+    --latar-lembut: #FAF9F7;
+    --garis-halus: #E6E1DC;
+    --bayangan-kartu: 0 4px 14px rgba(48, 42, 38, 0.06);
+}
+
+/* 2. RESET DASAR & PENGATURAN UMUM */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--latar-putih);
+    color: var(--teks-utama);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--warna-utama);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+h1, h2, h3, h4 {
+    color: var(--teks-utama);
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 1.45rem;
+    margin-bottom: 14px;
+}
+
+h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+}
+
+h4 {
+    font-size: 1rem;
+    margin: 16px 0 8px;
+}
+
+p {
+    color: var(--teks-sekunder);
+    margin-bottom: 12px;
+}
+
+strong {
+    color: var(--teks-utama);
+    font-weight: 600;
+}
+
+/* 3. HEADER & NAVIGASI ATAS (Mengganti Bottom Nav Mobile Figma) */
+header {
+    background-color: var(--latar-putih);
+    border-bottom: 1px solid var(--garis-halus);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    /* Menjaga lebar isi sejajar dengan main (maks 1100px) tanpa div tambahan */
+    padding: 14px max(20px, calc((100% - 1100px) / 2));
+}
+
+header > a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--warna-utama);
+    font-size: 1.05rem;
+}
+
+header > a:hover {
+    text-decoration: none;
+    opacity: 0.9;
+}
+
+header > a img {
+    width: auto;
+    height: 44px;
+    object-fit: contain;
+}
+
+header > a strong {
+    color: var(--warna-utama);
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: var(--teks-utama);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: var(--hijau-lembut);
+    color: var(--warna-utama);
+    text-decoration: none;
+}
+
+/* 4. KERANGKA UTAMA (MAIN & SECTION) */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 20px 56px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+section,
+aside {
+    background-color: var(--latar-putih);
+    border: 1px solid var(--garis-halus);
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: var(--bayangan-kartu);
+}
+
+/* Kotak Informasi Samping (Aside) di Beranda, Kantin, dan Riwayat */
+aside {
+    background-color: var(--hijau-lembut);
+    border-color: #CFE5D8;
+    border-left: 5px solid var(--warna-utama);
+    box-shadow: none;
+}
+
+aside h2 {
+    color: var(--warna-utama);
+}
+
+aside p {
+    color: var(--teks-utama);
+}
+
+aside ul {
+    margin-left: 20px;
+    color: var(--teks-utama);
+}
+
+aside li {
+    margin-bottom: 6px;
+}
+
+/* 5. GAYA TOMBOL & TAUTAN AKSI */
+/* Membuat pemisah tanda "|" terlihat halus di antara tombol-tombol */
+#pengenalan p:last-of-type,
+#promo-kantin p:last-of-type,
+#judul-pesan p:last-of-type,
+#judul-riwayat p:last-of-type,
+#konfirmasi-bayar p:last-of-type,
+#kontak-runner p:last-of-type {
+    color: var(--garis-halus);
+    margin-bottom: 0;
+}
+
+/* Tombol utama hijau solid */
+#galeri-menu > p a,
+#kantin-favorit article > p:last-of-type a,
+#konfirmasi-bayar p:last-of-type a:first-child,
+#kontak-runner p:last-of-type a:first-child,
+#ringkasan-aktif p:last-of-type a,
+#daftar-riwayat article p:last-of-type a,
+button[type="submit"] {
+    display: inline-block;
+    background-color: var(--warna-utama);
+    color: #FFFFFF;
+    padding: 11px 20px;
+    border: 2px solid var(--warna-utama);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 4px 6px 4px 0;
+    text-decoration: none;
+}
+
+#galeri-menu > p a:hover,
+#kantin-favorit article > p:last-of-type a:hover,
+#konfirmasi-bayar p:last-of-type a:first-child:hover,
+#kontak-runner p:last-of-type a:first-child:hover,
+#ringkasan-aktif p:last-of-type a:hover,
+#daftar-riwayat article p:last-of-type a:hover,
+button[type="submit"]:hover {
+    background-color: var(--hijau-hover);
+    border-color: var(--hijau-hover);
+    text-decoration: none;
+}
+
+/* Tombol sekunder (outline putih dengan garis hijau) */
+#promo-kantin p:last-of-type a,
+#judul-pesan p:last-of-type a,
+#judul-riwayat p:last-of-type a,
+#kode-qris p:last-of-type a,
+#konfirmasi-bayar p:last-of-type a:last-child,
+#kontak-runner p:last-of-type a:last-child,
+button[type="reset"] {
+    display: inline-block;
+    background-color: var(--latar-putih);
+    color: var(--warna-utama);
+    padding: 10px 18px;
+    border: 2px solid var(--warna-utama);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 4px 6px 4px 0;
+    text-decoration: none;
+}
+
+#promo-kantin p:last-of-type a:hover,
+#judul-pesan p:last-of-type a:hover,
+#judul-riwayat p:last-of-type a:hover,
+#kode-qris p:last-of-type a:hover,
+#konfirmasi-bayar p:last-of-type a:last-child:hover,
+#kontak-runner p:last-of-type a:last-child:hover,
+button[type="reset"]:hover {
+    background-color: var(--hijau-lembut);
+    text-decoration: none;
+}
+
+/* 6. HALAMAN BERANDA (index.html) */
+/* Hero Banner hijau tua dari layar Onboarding Figma */
+#pengenalan {
+    background-color: var(--warna-utama);
+    border: none;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 48px 32px;
+}
+
+#pengenalan h1 {
+    color: #FFFFFF;
+    font-size: 2.15rem;
+    max-width: 720px;
+    margin: 0 auto 14px;
+}
+
+#pengenalan p {
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 680px;
+    margin: 0 auto 24px;
+    font-size: 1.02rem;
+}
+
+#pengenalan p:last-of-type {
+    color: rgba(255, 255, 255, 0.35);
+    margin-bottom: 0;
+}
+
+#pengenalan p:last-of-type a {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin: 4px 6px;
+    border: 2px solid #FFFFFF;
+    color: #FFFFFF;
+    background-color: transparent;
+}
+
+#pengenalan p:last-of-type a:first-child {
+    background-color: #FFFFFF;
+    color: var(--warna-utama);
+}
+
+#pengenalan p:last-of-type a:hover {
+    opacity: 0.92;
+    text-decoration: none;
+}
+
+/* Grid 3 kolom untuk keunggulan layanan */
+#keunggulan {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+}
+
+#keunggulan > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 4px;
+}
+
+#keunggulan article {
+    background-color: var(--latar-putih);
+    border: 1px solid var(--garis-halus);
+    border-top: 4px solid var(--warna-utama);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: var(--bayangan-kartu);
+}
+
+#keunggulan article p {
+    margin-bottom: 0;
+}
+
+/* Grid galeri menu terlaris */
+#galeri-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+#galeri-menu > h2,
+#galeri-menu > p {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+#galeri-menu > p {
+    margin-top: 6px;
+    text-align: center;
+}
+
+figure {
+    background-color: var(--latar-lembut);
+    border: 1px solid var(--garis-halus);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+figure img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    background-color: #EFECE8;
+}
+
+figcaption {
+    padding: 12px 14px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--teks-utama);
+}
+
+/* Cara kerja pemesanan */
+#cara-kerja ol {
+    margin-left: 22px;
+    display: grid;
+    gap: 10px;
+}
+
+#cara-kerja li {
+    padding: 12px 16px;
+    background-color: var(--latar-lembut);
+    border-radius: 10px;
+    border-left: 4px solid var(--warna-utama);
+    color: var(--teks-utama);
+}
+
+/* Peta Google Maps Kampus A UNJ */
+#lokasi-kampus iframe {
+    width: 100%;
+    height: 380px;
+    border-radius: 12px;
+    display: block;
+    margin-top: 12px;
+}
+
+/* 7. HALAMAN KANTIN (kantin.html) */
+#promo-kantin,
+#judul-pesan,
+#judul-riwayat,
+#judul-pembayaran {
+    background-color: var(--latar-lembut);
+    border-left: 5px solid var(--warna-utama);
+}
+
+#kategori-menu ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#kategori-menu li {
+    background-color: var(--hijau-lembut);
+    color: var(--warna-utama);
+    border: 1px solid #CFE5D8;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+#kantin-favorit {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#kantin-favorit article {
+    background-color: var(--latar-putih);
+    border: 1px solid var(--garis-halus);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: var(--bayangan-kartu);
+}
+
+#kantin-favorit article h3 {
+    color: var(--warna-utama);
+    font-size: 1.3rem;
+}
+
+#kantin-favorit article figure {
+    display: inline-block;
+    width: 240px;
+    vertical-align: top;
+    margin: 10px 14px 14px 0;
+}
+
+#kantin-favorit article ul {
+    margin: 0 0 16px 20px;
+    color: var(--teks-utama);
+}
+
+#kantin-favorit article li {
+    margin-bottom: 6px;
+}
+
+#kantin-favorit article > p:last-of-type {
+    margin-bottom: 0;
+}
+
+/* 8. GAYA TABEL (kantin.html, pesan.html, pembayaran.html) */
+#jadwal-kantin,
+#ringkasan-pesanan,
+#rincian-bayar {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    border: 1px solid var(--garis-halus);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+caption {
+    text-align: left;
+    font-size: 0.9rem;
+    color: var(--teks-sekunder);
+    margin-bottom: 10px;
+}
+
+thead th {
+    background-color: var(--warna-utama);
+    color: #FFFFFF;
+    text-align: left;
+    padding: 13px 16px;
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+tbody td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--garis-halus);
+    font-size: 0.94rem;
+    color: var(--teks-utama);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--latar-lembut);
+}
+
+tfoot th,
+tfoot td {
+    padding: 14px 16px;
+    background-color: var(--hijau-lembut);
+    color: var(--warna-utama);
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+/* 9. HALAMAN FORMULIR PEMESANAN (pesan.html) */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+fieldset {
+    border: 1px solid var(--garis-halus);
+    border-radius: 12px;
+    padding: 20px;
+    background-color: var(--latar-lembut);
+}
+
+legend {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--warna-utama);
+    padding: 0 10px;
+    background-color: var(--latar-putih);
+    border: 1px solid var(--garis-halus);
+    border-radius: 8px;
+}
+
+fieldset p {
+    color: var(--teks-utama);
+    margin-bottom: 14px;
+}
+
+fieldset p:last-child {
+    margin-bottom: 0;
+}
+
+label {
+    font-weight: 500;
+    color: var(--teks-utama);
+    font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    margin-top: 6px;
+    padding: 11px 14px;
+    border: 1px solid #D8D1CB;
+    border-radius: 8px;
+    background-color: var(--latar-putih);
+    color: var(--teks-utama);
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--warna-utama);
+    box-shadow: 0 0 0 3px rgba(23, 97, 63, 0.14);
+}
+
+input[type="radio"] {
+    accent-color: var(--warna-utama);
+    margin-right: 8px;
+    margin-top: 6px;
+}
+
+/* 10. HALAMAN PEMBAYARAN QRIS (pembayaran.html) */
+#info-runner {
+    background-color: var(--hijau-lembut);
+    border-color: #CFE5D8;
+}
+
+#info-runner p:last-child {
+    margin-bottom: 0;
+}
+
+#kode-qris {
+    text-align: center;
+}
+
+#kode-qris figure {
+    max-width: 320px;
+    margin: 12px auto 18px;
+    padding: 16px;
+    background-color: var(--latar-putih);
+}
+
+/* Khusus gambar QRIS agar tidak terpotong (tetap utuh untuk discan) */
+#kode-qris figure img {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    background-color: var(--latar-putih);
+}
+
+#kode-qris figcaption {
+    text-align: center;
+    color: var(--teks-sekunder);
+    font-size: 0.85rem;
+    padding-bottom: 4px;
+}
+
+#konfirmasi-bayar {
+    text-align: center;
+}
+
+/* 11. HALAMAN RIWAYAT & STATUS PESANAN (riwayat.html) */
+/* Progres 3 tahap sejajar horizontal di layar desktop */
+#status-aktif ol {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 10px 0 22px;
+}
+
+#status-aktif ol li {
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid var(--garis-halus);
+    background-color: var(--latar-lembut);
+    color: var(--teks-sekunder);
+    font-size: 0.92rem;
+}
+
+/* Tahap 1: Selesai & Tahap 2: Sedang Berjalan */
+#status-aktif ol li:nth-child(1) {
+    background-color: var(--hijau-lembut);
+    border-color: #CFE5D8;
+    color: var(--teks-utama);
+}
+
+#status-aktif ol li:nth-child(2) {
+    background-color: var(--hijau-lembut);
+    border: 2px solid var(--warna-utama);
+    color: var(--teks-utama);
+}
+
+#status-aktif > figure {
+    margin-bottom: 20px;
+    background-color: var(--latar-putih);
+}
+
+/* Khusus peta rute kampus agar seluruh jalur terlihat utuh */
+#status-aktif > figure img {
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+#kontak-runner,
+#ringkasan-aktif {
+    background-color: var(--latar-lembut);
+    border: 1px solid var(--garis-halus);
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 16px;
+}
+
+#ringkasan-aktif ul {
+    margin: 0 0 16px 20px;
+    color: var(--teks-utama);
+}
+
+#ringkasan-aktif li {
+    margin-bottom: 6px;
+}
+
+/* Grid 3 kolom kartu riwayat pesanan selesai */
+#daftar-riwayat {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+}
+
+#daftar-riwayat > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 4px;
+}
+
+#daftar-riwayat article {
+    background-color: var(--latar-putih);
+    border: 1px solid var(--garis-halus);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: var(--bayangan-kartu);
+    display: flex;
+    flex-direction: column;
+}
+
+#daftar-riwayat article figure {
+    margin-bottom: 14px;
+}
+
+#daftar-riwayat article p {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+/* Mendorong tombol "Pesan Lagi" sejajar di bagian bawah tiap kartu */
+#daftar-riwayat article p:last-of-type {
+    margin-top: auto;
+    padding-top: 10px;
+    margin-bottom: 0;
+}
+
+/* 12. FOOTER (Seragam di Semua Halaman - Latar Hijau) */
+footer {
+    background-color: var(--warna-utama);
+    color: #FFFFFF;
+    padding: 36px max(20px, calc((100% - 1100px) / 2));
+    text-align: center;
+}
+
+footer h2 {
+    color: #FFFFFF;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 0.92rem;
+    color: #E2E8E5;
+    margin-bottom: 6px;
+}
+
+footer a {
+    color: #FFFFFF;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: var(--hijau-lembut);
+}
+
+footer p:last-child {
+    margin-top: 14px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+/* 13. RESPONSIF (Layar Tablet & HP) */
+@media (max-width: 900px) {
+    #keunggulan,
+    #daftar-riwayat,
+    #status-aktif ol {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #kantin-favorit article figure {
+        width: calc(50% - 12px);
+    }
+}
+
+@media (max-width: 640px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    nav a {
+        padding: 7px 10px;
+        font-size: 0.88rem;
+    }
+
+    main {
+        padding: 20px 14px 40px;
+        gap: 20px;
+    }
+
+    section,
+    aside {
+        padding: 20px 16px;
+    }
+
+    #pengenalan {
+        padding: 32px 18px;
+    }
+
+    #pengenalan h1 {
+        font-size: 1.55rem;
+    }
+
+    #keunggulan,
+    #daftar-riwayat,
+    #status-aktif ol {
+        grid-template-columns: 1fr;
+    }
+
+    #kantin-favorit article figure {
+        display: block;
+        width: 100%;
+        margin: 10px 0 14px;
+    }
+
+    #lokasi-kampus iframe {
+        height: 280px;
+    }
+
+    thead th,
+    tbody td,
+    tfoot th,
+    tfoot td {
+        padding: 10px 12px;
+        font-size: 0.86rem;
+    }
+}

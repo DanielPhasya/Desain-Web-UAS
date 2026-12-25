@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran QRIS - JasTiFud Kampus A UNJ</title>
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    
+    <header>
+        <a href="index.html">
+            <img src="img/logo jastifud.png" alt="Logo JasTiFud Kampus A UNJ" width="120">
+            <strong>JasTiFud Kampus A UNJ</strong>
+        </a>
+
+        <nav aria-label="Navigasi Utama">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="kantin.html">Kantin</a></li>
+                <li><a href="pesan.html">Pesan</a></li>
+                <li><a href="pembayaran.html">Pembayaran</a></li>
+                <li><a href="riwayat.html">Riwayat &amp; Status</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Kerangka Main: Informasi pembayaran QRIS dan rincian biaya -->
+    <main>
+
+        <!-- Bagian Judul & Batas Waktu -->
+        <section id="judul-pembayaran">
+            <h1>Pembayaran QRIS</h1>
+            <p>Nomor Pesanan: <strong>#JST-8902</strong></p>
+            <p>Selesaikan pembayaran dalam <strong>14:59</strong> menit agar pesanan segera diproses oleh Runner.</p>
+        </section>
+
+        <!-- Bagian Info Runner -->
+        <section id="info-runner">
+            <h2>Runner yang Bertugas</h2>
+            <p><strong>Budi (Runner)</strong> - Rating 4.9/5</p>
+            <p>Scan QRIS di bawah ini untuk mentransfer pembayaran pesanan dan jasa pengantaran.</p>
+        </section>
+
+        <!-- Bagian Kode QRIS -->
+        <section id="kode-qris">
+            <h2>Scan Kode QRIS</h2>
+            <figure>
+                <img src="img/qr-dummy.png" alt="Kode QRIS pembayaran JasTiFud untuk Runner Budi" width="260">
+                <figcaption>Mendukung pembayaran melalui GoPay, OVO, DANA, ShopeePay, BCA, dan Mandiri.</figcaption>
+            </figure>
+            <p>
+                <a href="img/qr-dummy.png" download="qris-jastifud.png">Unduh QR Code</a>
+            </p>
+        </section>
+
+        <!-- Bagian Tabel Rincian Total Bayar -->
+        <section id="rincian-bayar">
+            <h2>Rincian Pembayaran</h2>
+            <p>Titik jemput: <strong>Kantin Blok M</strong> | Titik antar: <strong>Gedung Raden Kartini (GRK), Lantai 3, Ruang 304</strong></p>
+
+            <table>
+                <caption>Total Tagihan Pesanan #JST-8902</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Keterangan</th>
+                        <th scope="col">Jumlah</th>
+                        <th scope="col">Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Nasi Ayam Geprek Mas Ba'oy (Rp 20.000)</td>
+                        <td>2 porsi</td>
+                        <td>Rp 40.000</td>
+                    </tr>
+                    <tr>
+                        <td>Ongkos titip (pengantaran Runner)</td>
+                        <td>1 pesanan</td>
+                        <td>Rp 3.000</td>
+                    </tr>
+                    <tr>
+                        <td>Biaya layanan</td>
+                        <td>1 pesanan</td>
+                        <td>Rp 1.000</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="2">Total Bayar</th>
+                        <td><strong>Rp 44.000</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- Bagian Konfirmasi Pembayaran -->
+        <section id="konfirmasi-bayar">
+            <h2>Konfirmasi</h2>
+            <p>Pesanan akan diteruskan ke Runner setelah pembayaran terverifikasi.</p>
+            <p>
+                <a href="riwayat.html">Saya Sudah Bayar</a> |
+                <a href="pesan.html">Kembali ke Checkout</a>
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Kerangka Footer: Seragam dengan halaman lainnya -->
+    <footer>
+        <h2>Kontak dan Informasi</h2>
+        <p>Area layanan: Kampus A Universitas Negeri Jakarta (<a href="https://maps.app.goo.gl/rJh5ktwyUwh27aVx5" target="_blank" rel="noopener noreferrer">Lihat di Google Maps</a>)</p>
+        <p>Email: info@jastifud.ac.id</p>
+        <p>Telepon: (021) 12345678</p>
+        <p>&copy; 2026 JasTiFud Kampus A UNJ. Hak cipta dilindungi.</p>
+    </footer>
+
+</body>
+</html>

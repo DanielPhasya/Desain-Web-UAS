@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat &amp; Status Pesanan - JasTiFud Kampus A UNJ</title>
+    <!-- Menghubungkan font Inter sesuai tipografi Figma -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- File CSS akan kita isi di langkah berikutnya -->
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <!-- Kerangka Header: Seragam dengan halaman lainnya -->
+    <header>
+        <a href="index.html">
+            <img src="img/logo jastifud.png" alt="Logo JasTiFud Kampus A UNJ" width="120">
+            <strong>JasTiFud Kampus A UNJ</strong>
+        </a>
+
+        <nav aria-label="Navigasi Utama">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="kantin.html">Kantin</a></li>
+                <li><a href="pesan.html">Pesan</a></li>
+                <li><a href="pembayaran.html">Pembayaran</a></li>
+                <li><a href="riwayat.html">Riwayat &amp; Status</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Kerangka Main: Status pesanan aktif dan riwayat pesanan selesai -->
+    <main>
+
+        <!-- Bagian Judul & Ringkasan Jumlah Pesanan -->
+        <section id="judul-riwayat">
+            <h1>Riwayat &amp; Status Pesanan</h1>
+            <p>Pantau perjalanan pesanan yang sedang berlangsung atau pesan kembali menu favoritmu dari 3 kantin utama Kampus A UNJ.</p>
+            <p>
+                <a href="#status-aktif">Pesanan Berjalan (1)</a> |
+                <a href="#daftar-riwayat">Pesanan Selesai (3)</a>
+            </p>
+        </section>
+
+        <!-- Bagian Status Pesanan Aktif (gabungan dari layar Status Pesanan Figma) -->
+        <section id="status-aktif">
+            <h2>Status Pesanan Aktif (#JST-8902)</h2>
+            <p>Estimasi tiba: <strong>12 - 15 Menit</strong></p>
+
+            <!-- Tahapan progres pengantaran 3 langkah -->
+            <h3>Progres Pengantaran</h3>
+            <ol>
+                <li><strong>Diproses</strong> - Pembayaran telah terverifikasi (Selesai).</li>
+                <li><strong>Diantar</strong> - <em>Sedang berjalan:</em> Runner sedang mengambil pesananmu di Kantin Blok M.</li>
+                <li><strong>Selesai</strong> - Menunggu pesanan tiba di ruanganmu.</li>
+            </ol>
+
+            <!-- Gambar rute kampus UNJ -->
+            <figure>
+                <img src="img/Map-fix.jpeg" alt="Peta rute pengantaran dari Kantin Blok M menuju Gedung Raden Kartini" width="500">
+                <figcaption>Rute kampus: Kantin Blok M menuju Gedung Raden Kartini (GRK), Lantai 3, Ruang 304.</figcaption>
+            </figure>
+
+            <!-- Kartu Informasi Runner & Kontak -->
+            <article id="kontak-runner">
+                <h3>Runner yang Mengantar</h3>
+                <p><strong>Budi</strong> (Runner JasTiFud) - Rating 4.9/5</p>
+                <p>
+                    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">Chat Runner (WhatsApp)</a> |
+                    <a href="tel:081234567890">Panggil / Telepon</a>
+                </p>
+            </article>
+
+            <!-- Ringkasan Pesanan Aktif -->
+            <article id="ringkasan-aktif">
+                <h3>Ringkasan Pengantaran</h3>
+                <ul>
+                    <li>Titik jemput: Kantin Blok M</li>
+                    <li>Titik antar: Gedung Raden Kartini (GRK), Lantai 3, Ruang 304</li>
+                    <li>Menu: 2x Nasi Ayam Geprek Mas Ba'oy (Rp 40.000)</li>
+                    <li>Ongkos titip: Rp 3.000 | Biaya layanan: Rp 1.000</li>
+                    <li>Total pembayaran: <strong>Rp 44.000</strong></li>
+                </ul>
+                <p><a href="#daftar-riwayat">Pesanan Sudah Diterima / Selesai</a></p>
+            </article>
+        </section>
+
+        <!-- Bagian Daftar Riwayat Pesanan Selesai -->
+        <section id="daftar-riwayat">
+            <h2>Catatan Transaksi Selesai</h2>
+
+            <!-- Riwayat 1: Kantin Blok M -->
+            <article>
+                <figure>
+                    <img src="img/ayam geprek.avif" alt="Nasi Ayam Geprek Mas Ba'oy Kantin Blok M" width="220">
+                    <figcaption>Kantin Blok M</figcaption>
+                </figure>
+                <h3>Kantin Blok M</h3>
+                <p>Tanggal: 24 Okt 2026, 12:30 WIB</p>
+                <p>Menu: Nasi Ayam Geprek Mas Ba'oy (Rp 20.000), Es Teh Manis (Rp 5.000)</p>
+                <p>Ongkos titip: Rp 3.000 | Biaya layanan: Rp 1.000</p>
+                <p>Total pembayaran: <strong>Rp 29.000</strong></p>
+                <p>Status: <strong>Selesai</strong></p>
+                <p><a href="pesan.html">Pesan Lagi</a></p>
+            </article>
+
+            <!-- Riwayat 2: Kantin Biru -->
+            <article>
+                <figure>
+                    <img src="img/mie ayam.webp" alt="Mie Ayam Kantin Biru" width="220">
+                    <figcaption>Kantin Biru</figcaption>
+                </figure>
+                <h3>Kantin Biru</h3>
+                <p>Tanggal: 23 Okt 2026, 11:45 WIB</p>
+                <p>Menu: Mie Ayam (Rp 15.000), Es Jeruk (Rp 5.000)</p>
+                <p>Ongkos titip: Rp 3.000 | Biaya layanan: Rp 1.000</p>
+                <p>Total pembayaran: <strong>Rp 24.000</strong></p>
+                <p>Status: <strong>Selesai</strong></p>
+                <p><a href="pesan.html">Pesan Lagi</a></p>
+            </article>
+
+            <!-- Riwayat 3: Kantin Daksinapati -->
+            <article>
+                <figure>
+                    <img src="img/nasi goreng.jpg" alt="Nasi Goreng Kantin Daksinapati" width="220">
+                    <figcaption>Kantin Daksinapati</figcaption>
+                </figure>
+                <h3>Kantin Daksinapati</h3>
+                <p>Tanggal: 21 Okt 2026, 13:15 WIB</p>
+                <p>Menu: Nasi Goreng (Rp 15.000), Es Teh Manis (Rp 5.000)</p>
+                <p>Ongkos titip: Rp 3.000 | Biaya layanan: Rp 1.000</p>
+                <p>Total pembayaran: <strong>Rp 24.000</strong></p>
+                <p>Status: <strong>Selesai</strong></p>
+                <p><a href="pesan.html">Pesan Lagi</a></p>
+            </article>
+        </section>
+
+        <!-- Bagian Samping: Bantuan & Jam Operasional -->
+        <aside>
+            <h2>Bantuan Pesanan</h2>
+            <p>Jika ada kendala pada pesanan yang sedang berjalan, segera hubungi Runner melalui tombol di atas atau kirim email ke <strong>info@jastifud.ac.id</strong> maksimal 30 menit setelah pesanan diterima.</p>
+            <p>Jam layanan pengantaran: Senin - Jumat, pukul <strong>07.00 - 18.00 WIB</strong>.</p>
+        </aside>
+
+    </main>
+
+    <!-- Kerangka Footer: Seragam dengan halaman lainnya -->
+    <footer>
+        <h2>Kontak dan Informasi</h2>
+        <p>Area layanan: Kampus A Universitas Negeri Jakarta (<a href="https://maps.app.goo.gl/rJh5ktwyUwh27aVx5" target="_blank" rel="noopener noreferrer">Lihat di Google Maps</a>)</p>
+        <p>Email: info@jastifud.ac.id</p>
+        <p>Telepon: (021) 12345678</p>
+        <p>&copy; 2026 JasTiFud Kampus A UNJ. Hak cipta dilindungi.</p>
+    </footer>
+
+</body>
+</html>

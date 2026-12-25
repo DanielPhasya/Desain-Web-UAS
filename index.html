@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - JasTiFud Kampus A UNJ</title>
+    <!-- Menghubungkan font Inter sesuai tipografi Figma -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Menghubungkan file stylesheet utama -->
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <!-- Kerangka Header: Logo dan navigasi utama antar halaman -->
+    <header>
+        <a href="index.html">
+            <img src="img/logo jastifud.png" alt="Logo JasTiFud Kampus A UNJ" width="120">
+            <strong>JasTiFud Kampus A UNJ</strong>
+        </a>
+
+        <nav aria-label="Navigasi Utama">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="kantin.html">Kantin</a></li>
+                <li><a href="pesan.html">Pesan</a></li>
+                <li><a href="pembayaran.html">Pembayaran</a></li>
+                <li><a href="riwayat.html">Riwayat &amp; Status</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Kerangka Main: Isi utama halaman beranda -->
+    <main>
+
+        <!-- Bagian Hero / Pengenalan Utama (gabungan dari layar onboarding Figma) -->
+        <section id="pengenalan">
+            <h1>Laper dan Mager Antre di Kantin Kampus? JasTiFud-in Aja!</h1>
+            <p>Nikmati makanan favoritmu di Kampus A UNJ tanpa ribet antre. Layanan jasa titip makanan dari Kantin Blok M, Kantin Biru, dan Kantin Daksinapati untuk mahasiswa, dosen, dan karyawan UNJ.</p>
+            <p>
+                <a href="kantin.html">Lihat Menu Kantin</a> |
+                <a href="#cara-kerja">Cara Kerja</a> |
+                <a href="#lokasi-kampus">Area Kampus</a>
+            </p>
+        </section>
+
+        <!-- Bagian Informasi Jam Operasional & Tarif Layanan -->
+        <aside>
+            <h2>Jam Operasional &amp; Tarif Layanan</h2>
+            <p>Buka setiap Senin – Jumat (07.00 – 18.00 WIB) khusus area Kampus A UNJ.</p>
+            <ul>
+                <li>Ongkos titip: Rp 3.000 per pesanan</li>
+                <li>Biaya layanan: Rp 1.000 per pesanan</li>
+            </ul>
+        </aside>
+
+        <!-- Bagian Keunggulan Layanan -->
+        <section id="keunggulan">
+            <h2>Kenapa Pakai JasTiFud?</h2>
+
+            <article>
+                <h3>Nggak Buang Waktu</h3>
+                <p>Pesan makanan favoritmu tanpa harus mengantre di kantin saat jam istirahat padat. Waktu dan tenaga jadi lebih hemat.</p>
+            </article>
+
+            <article>
+                <h3>Diantar Anak Kampus Sendiri</h3>
+                <p>Pesananmu dibelikan dan diantar langsung oleh Runner sesama mahasiswa UNJ ke gedung, lantai, dan ruangan tujuanmu.</p>
+            </article>
+
+            <article>
+                <h3>Lengkap di 3 Kantin Kampus A</h3>
+                <p>Tersedia pilihan menu lengkap dari Kantin Blok M, Kantin Biru, dan Kantin Daksinapati dengan tarif transparan.</p>
+            </article>
+        </section>
+
+        <!-- Bagian Galeri Menu Terlaris -->
+        <section id="galeri-menu">
+            <h2>Menu Terlaris Minggu Ini</h2>
+            
+
+            <figure>
+                <img src="img/ayam geprek.avif" alt="Nasi Ayam Geprek Mas Ba'oy" width="300">
+                <figcaption>Nasi Ayam Geprek Mas Ba'oy - Kantin Blok M: Rp 20.000</figcaption>
+            </figure>
+
+            <figure>
+                <img src="img/mie ayam.webp" alt="Mie Ayam Kantin Biru" width="300">
+                <figcaption>Mie Ayam - Kantin Biru: Rp 15.000</figcaption>
+            </figure>
+
+            <figure>
+                <img src="img/nasi goreng.jpg" alt="Nasi Goreng Kantin Daksinapati" width="300">
+                <figcaption>Nasi Goreng - Kantin Daksinapati: Rp 15.000</figcaption>
+            </figure>
+
+            <figure>
+                <img src="img/Kopi susu.jpeg" alt="Kopi Susu Dingin Kantin Blok M" width="300">
+                <figcaption>Kopi Susu Dingin - Kantin Blok M: Rp 15.000</figcaption>
+            </figure>
+
+            <figure>
+                <img src="img/es teh manis.jpg" alt="Es Teh Manis Kantin Blok M" width="300">
+                <figcaption>Es Teh Manis - Kantin Blok M: Rp 5.000</figcaption>
+            </figure>
+
+            <p><a href="kantin.html">Lihat Semua Kantin dan Menu</a></p>
+        </section>
+
+        <!-- Bagian Cara Kerja Pemesanan -->
+        <section id="cara-kerja">
+            <h2>Cara Kerja Pemesanan</h2>
+            <ol>
+                <li>Pilih kantin dan menu favoritmu di halaman <a href="kantin.html">Kantin</a>.</li>
+                <li>Isi formulir lokasi gedung dan ruangan antar di halaman <a href="pesan.html">Pesan</a>.</li>
+                <li>Bayar total pesanan (harga menu + ongkos titip Rp 3.000 + biaya layanan Rp 1.000) melalui QRIS atau metode lain yang tersedia.</li>
+                <li>Pantau status pengantaran oleh Runner hingga makanan tiba di ruanganmu pada halaman <a href="riwayat.html">Riwayat &amp; Status</a>.</li>
+            </ol>
+        </section>
+
+        <!-- Bagian Lokasi Kampus (Embed Google Maps) -->
+        <section id="lokasi-kampus">
+            <h2>Area Kampus A UNJ</h2>
+            <p>Pengantaran mencakup area Kampus A Universitas Negeri Jakarta, Jl. Rawamangun Muka, RT.11/RW.14, Rawamangun, Kec. Pulo Gadung, Kota Jakarta Timur, DKI Jakarta 13220.</p>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.524885013205!2d106.8790439!3d-6.194259!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f4ed14403213%3A0x2412a91a0f6a01c8!2sUniversitas%20Negeri%20Jakarta!5e0!3m2!1sid!2sid!4v1796256947945!5m2!1sid!2sid"
+                width="600"
+                height="450"
+                title="Peta lokasi Kampus A Universitas Negeri Jakarta di Rawamangun, Jakarta Timur"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+        </section>
+
+    </main>
+
+    <!-- Kerangka Footer: Kontak dan hak cipta (di luar main) -->
+    <footer>
+        <h2>Kontak dan Informasi</h2>
+        <p>Area layanan: Kampus A Universitas Negeri Jakarta (<a href="https://maps.app.goo.gl/rJh5ktwyUwh27aVx5" target="_blank" rel="noopener noreferrer">Lihat di Google Maps</a>)</p>
+        <p>Email: info@jastifud.ac.id</p>
+        <p>Telepon: (021) 12345678</p>
+        <p>&copy; 2026 JasTiFud Kampus A UNJ. Hak cipta dilindungi.</p>
+    </footer>
+
+</body>
+</html>
